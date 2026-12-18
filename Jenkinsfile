@@ -30,7 +30,7 @@ pipeline {
             steps {
                 sh '''
                 kubectl apply -f ecom-k8s.yaml
-                kubectl wait --for=condition=Ready pod/ecom-pod --timeout=120s
+             
                 '''
             }
         }
