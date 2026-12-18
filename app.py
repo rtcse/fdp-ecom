@@ -5,7 +5,7 @@ import socket
 PRODUCTS = {
     "1": {"name": "DevOps Handbook", "price": 35},
     "2": {"name": "Docker T-Shirt", "price": 20},
-    "3": {"name": "Kubernetes Mug", "price": 15},
+    "3": {"name": "RT Mug ", "price": 15},
 }
 CART = []
 
