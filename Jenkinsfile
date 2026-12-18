@@ -12,14 +12,7 @@ pipeline {
             }
         }
 
-        stage('2. Delete Old Pod & Clean Minikube Image') {
-            steps {
-                sh '''
-                kubectl delete pod ecom-pod --ignore-not-found=true
-                minikube image rm ${IMAGE_NAME} || true
-                '''
-            }
-        }
+        
 
         stage('3. Build Fresh Docker Image') {
             steps {
